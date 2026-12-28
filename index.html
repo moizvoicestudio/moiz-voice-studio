@@ -251,13 +251,24 @@ footer{background:linear-gradient(180deg,transparent,rgba(139,92,246,.05))}
 ::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:#262638;border-radius:99px}::-webkit-scrollbar-track{background:#07070c}
 @media(max-width:900px){.hero{padding-top:56px}.hero-stats .stat{padding:0 16px}.plan.popular{transform:none}.nav-links{border-radius:16px}.wave-card{padding:18px}.app-tabs a{padding:9px 15px;font-size:.88rem}}
 @media(prefers-reduced-motion:reduce){.wc-bars span,.pill .pulse{animation:none}html{scroll-behavior:auto}}
+
+/* free voice section */
+.free-voice-card{margin-top:44px;background:linear-gradient(135deg,rgba(139,92,246,.20),rgba(34,211,238,.10) 55%,rgba(255,255,255,.03));border:1px solid rgba(139,92,246,.5);border-radius:var(--radius-lg);box-shadow:0 30px 80px rgba(139,92,246,.22),inset 0 1px 0 rgba(255,255,255,.10);padding:42px;text-align:center;position:relative;overflow:hidden}
+.free-voice-card::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,rgba(34,211,238,.8),transparent)}
+.free-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.45);color:#a5f3fc;font-weight:800;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+.free-voice-card h2{font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-.035em;margin:18px 0 12px}
+.free-voice-card .lead{margin:0 auto}
+.free-points{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 30px}
+.free-points span{padding:9px 16px;border-radius:999px;background:rgba(7,7,12,.45);border:1px solid rgba(255,255,255,.12);font-weight:700;font-size:.92rem}
+.free-note{color:var(--muted);font-size:.9rem;margin-top:16px}
+@media(max-width:700px){.free-voice-card{padding:30px 22px}}
 </style>
 </head>
 <body>
 <div class="ambient"></div>
 <header><div class="wrap nav">
 <a class="brand" href="index.html"><img src="logo.png" alt="Moiz Voice Studio logo">Moiz Voice Studio<span class="dot">.</span></a>
-<nav class="nav-links"><a href="index.html" class="active">Home</a><a href="generate.html">Generate Voice</a><a href="clone.html">Voice Clone</a><a href="packages.html">Packages</a><a href="blog/">Blog</a></nav>
+<nav class="nav-links"><a href="index.html" class="active">Home</a><a href="index.html#free-voice">Free Voice</a><a href="generate.html">Generate Voice</a><a href="clone.html">Voice Clone</a><a href="packages.html">Packages</a><a href="blog/">Blog</a></nav>
 <div class="nav-cta"><a class="btn btn-primary btn-sm" href="MoizVoiceStudio.zip" download>⬇ Download Extension</a></div>
 </div></header>
 <main>
@@ -276,6 +287,26 @@ footer{background:linear-gradient(180deg,transparent,rgba(139,92,246,.05))}
         <div class="stat"><div class="num">2 free</div><div class="lbl">Voices, unlimited length</div></div>
         <div class="stat"><div class="num">Unlimited</div><div class="lbl">Downloads in $15 plan</div></div>
         <div class="stat"><div class="num">$15</div><div class="lbl">One plan / month</div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= FREE VOICE ================= -->
+  <section class="block" id="free-voice">
+    <div class="wrap">
+      <div class="free-voice-card">
+        <span class="free-badge">🎁 Free Voice</span>
+        <h2>Get <span class="grad">2 free voices</span> — unlimited length</h2>
+        <p class="lead">Start right now on the website. Write any script, as long as you like, pick a voice in 100+ languages and listen instantly. No sign-up and no card needed.</p>
+        <div class="free-points">
+          <span>✓ 2 free voices</span>
+          <span>✓ Unlimited length</span>
+          <span>✓ No card needed</span>
+          <span>✓ 100+ languages</span>
+        </div>
+        <a class="btn btn-primary" href="generate.html">🎙️ Try 2 Free Voices</a>
+        <p class="free-note">Want voice cloning and unlimited MP3 downloads? They are included in the one $15/month plan.</p>
       </div>
     </div>
   </section>
@@ -370,6 +401,7 @@ footer{background:linear-gradient(180deg,transparent,rgba(139,92,246,.05))}
       <div class="foot-links">
         <div>
           <h4>Product</h4>
+          <a href="index.html#free-voice">Free Voice</a>
           <a href="generate.html">Generate Voice</a>
           <a href="clone.html">Voice Clone</a>
           <a href="index.html#features">Features</a>
