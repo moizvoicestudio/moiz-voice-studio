@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="google-site-verification" content="08LiV6ft5aq9_zerHQdTK6ju0ffBF4wbUuQCMjcStrU" />  
-  <meta name="google-adsense-account" content="ca-pub-1798344892903976">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1798344892903976" crossorigin="anonymous"></script>
+<meta name="google-site-verification" content="08LiV6ft5aq9_zerHQdTK6ju0ffBF4wbUuQCMjcStrU" />
+<meta name="google-adsense-account" content="ca-pub-1798344892903976">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1798344892903976" crossorigin="anonymous"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Moiz Voice Studio — Turn Text Into Natural Voice, In Any Language</title>
-<meta name="description" content="Moiz Voice Studio turns any script into natural-sounding voice in 100+ languages. Try it free right here — clone your own voice and clone your own voice with the $15/month plan.">
+<meta name="description" content="Moiz Voice Studio turns any script into natural voice in 100+ languages. Generate voice free, clone your own voice with the $15/month plan, and download the Chrome extension.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -180,35 +180,98 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
   .modal-plans{grid-template-columns:1fr}
   .plan.popular{order:-1}
 }
+
+.nav-links a.active{color:var(--text);font-weight:700}
+.hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.hero-actions .btn{padding:15px 28px;font-size:1rem;border-radius:14px}
+.page-hero{padding:64px 0 10px;text-align:center}
+.page-hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:20px auto 14px;max-width:760px}
+.page-hero h1 .grad{background:linear-gradient(92deg,var(--acc) 10%,var(--acc-2) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.page-hero p.sub{color:var(--muted);font-size:1.08rem;max-width:620px;margin:0 auto}
+.clone-card{max-width:820px;margin:34px auto 0;background:linear-gradient(180deg,var(--card-2),var(--card));border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:30px}
+@media(max-width:900px){.nav{flex-wrap:wrap}.nav-links{display:flex;gap:18px;order:3;width:100%;overflow-x:auto;padding-bottom:4px;white-space:nowrap}.nav-cta .btn-ghost{display:none}}
+
+/* ===== Professional polish layer (Suno/ElevenLabs-class SaaS) ===== */
+:root{--bg:#07070c;--card:#101018;--card-2:#151522;--line:#262638;--line-soft:#1c1c2a;--acc:#8b5cf6;--acc-2:#22d3ee;--radius:18px;--radius-lg:26px}
+body{background:#07070c}
+.wrap{max-width:1180px}
+header{background:rgba(7,7,12,.66);backdrop-filter:blur(20px) saturate(1.4);-webkit-backdrop-filter:blur(20px) saturate(1.4);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav{padding:13px 0}
+.brand img{box-shadow:0 6px 20px rgba(139,92,246,.45)}
+.nav-links{gap:6px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.06);padding:5px;border-radius:999px}
+.nav-links a{padding:7px 15px;border-radius:999px;transition:background .18s,color .18s}
+.nav-links a:hover{background:rgba(255,255,255,.07)}
+.nav-links a.active{background:linear-gradient(135deg,rgba(139,92,246,.9),rgba(90,61,240,.9));color:#fff;box-shadow:0 6px 18px rgba(139,92,246,.4)}
+.btn{transition:transform .18s,box-shadow .18s,background .18s,border-color .18s}
+.btn-primary{background:linear-gradient(135deg,#8b5cf6,#6d28d9 55%,#4f46e5);box-shadow:0 12px 36px rgba(139,92,246,.42),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn-ghost{background:rgba(255,255,255,.04);backdrop-filter:blur(8px)}
+.btn-ghost:hover{border-color:rgba(139,92,246,.55);background:rgba(139,92,246,.10)}
+:focus-visible{outline:2px solid var(--acc-2);outline-offset:3px;border-radius:8px}
+.hero{padding:92px 0 30px}
+.hero h1,.page-hero h1{letter-spacing:-.04em}
+.hero h1 .grad,.page-hero h1 .grad{background:linear-gradient(92deg,#a78bfa,#818cf8 45%,#22d3ee);-webkit-background-clip:text;background-clip:text}
+.pill{background:rgba(139,92,246,.10);border-color:rgba(139,92,246,.35);color:#c4b5fd}
+.hero-stats{gap:0;margin-top:38px}
+.hero-stats .stat{padding:0 30px;border-left:1px solid rgba(255,255,255,.08)}
+.hero-stats .stat:first-child{border-left:none}
+/* waveform player card */
+.wave-card{max-width:860px;margin:46px auto 0;text-align:left;background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.09);border-radius:24px;padding:22px 24px;box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(14px)}
+.wave-card .wc-top{display:flex;align-items:center;gap:14px}
+.wc-play{width:52px;height:52px;flex-shrink:0;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#8b5cf6,#4f46e5);color:#fff;font-size:1.05rem;box-shadow:0 12px 32px rgba(139,92,246,.5);transition:transform .18s}
+.wc-play:hover{transform:scale(1.06)}
+.wc-meta{min-width:0}
+.wc-title{font-weight:800;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wc-sub{color:var(--muted);font-size:.86rem}
+.wc-bars{display:flex;align-items:center;gap:3px;height:56px;margin-top:18px}
+.wc-bars span{flex:1;border-radius:99px;background:linear-gradient(180deg,#a78bfa,#22d3ee);opacity:.85;animation:eq 1.6s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.55)}to{transform:scaleY(1)}}
+.chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:26px}
+.chip{padding:7px 15px;border-radius:999px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.035);color:var(--muted);font-size:.86rem;font-weight:600;transition:border-color .18s,color .18s,transform .18s}
+.chip:hover{border-color:rgba(139,92,246,.6);color:var(--text);transform:translateY(-2px)}
+.chip.hot{border-color:rgba(139,92,246,.55);color:#c4b5fd;background:rgba(139,92,246,.10)}
+/* app tabs */
+.app-tabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:34px auto 0;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);border-radius:999px;padding:6px;width:fit-content;max-width:100%}
+.app-tabs a{padding:10px 22px;border-radius:999px;color:var(--muted);font-weight:700;font-size:.93rem;transition:background .18s,color .18s}
+.app-tabs a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.app-tabs a.on{background:linear-gradient(135deg,#8b5cf6,#4f46e5);color:#fff;box-shadow:0 8px 24px rgba(139,92,246,.42)}
+/* cards & studio */
+.card,.plan,.ext-card,.faq details{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.015));border-color:rgba(255,255,255,.07);position:relative}
+.card::before,.plan::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,rgba(167,139,250,.55),transparent);border-radius:99px}
+.card:hover{border-color:rgba(139,92,246,.45);box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.card .icon{background:linear-gradient(135deg,rgba(139,92,246,.28),rgba(34,211,238,.16));border:1px solid rgba(139,92,246,.3)}
+.studio-card,.clone-card{background:linear-gradient(180deg,#161624,#0e0e17);border-color:rgba(255,255,255,.09);box-shadow:0 36px 90px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.07)}
+.studio-head{background:rgba(255,255,255,.025)}
+textarea#script,select#voice{background:#0a0a12;border-color:rgba(255,255,255,.10)}
+textarea#script:focus,select#voice:focus{border-color:var(--acc);box-shadow:0 0 0 4px rgba(139,92,246,.18)}
+.plan.popular{transform:translateY(-8px);border-color:rgba(139,92,246,.7);box-shadow:0 30px 70px rgba(139,92,246,.28)}
+.faq details[open]{border-color:rgba(139,92,246,.4)}
+section.block{padding:88px 0 8px}
+footer{background:linear-gradient(180deg,transparent,rgba(139,92,246,.05))}
+.ad-box{border-radius:16px;background:rgba(255,255,255,.02)}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:#262638;border-radius:99px}::-webkit-scrollbar-track{background:#07070c}
+@media(max-width:900px){.hero{padding-top:56px}.hero-stats .stat{padding:0 16px}.plan.popular{transform:none}.nav-links{border-radius:16px}.wave-card{padding:18px}.app-tabs a{padding:9px 15px;font-size:.88rem}}
+@media(prefers-reduced-motion:reduce){.wc-bars span,.pill .pulse{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="ambient"></div>
-
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#"><img src="logo.png" alt="Moiz Voice Studio logo">Moiz Voice Studio<span class="dot">.</span></a>
-    <nav class="nav-links">
-      <a href="#studio">Voice Maker</a>
-      <a href="#features">Features</a>
-      <a href="#pricing">Pricing</a> <a href="blog/">Blog</a>
-      <a href="#extension">Extension</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <div class="nav-cta">
-      <a class="btn btn-ghost btn-sm" href="#pricing">See plans</a>
-      <a class="btn btn-primary btn-sm" href="#studio">Try it free</a>
-    </div>
-  </div>
-</header>
-
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img src="logo.png" alt="Moiz Voice Studio logo">Moiz Voice Studio<span class="dot">.</span></a>
+<nav class="nav-links"><a href="index.html" class="active">Home</a><a href="generate.html">Generate Voice</a><a href="clone.html">Voice Clone</a><a href="packages.html">Packages</a><a href="blog/">Blog</a></nav>
+<div class="nav-cta"><a class="btn btn-primary btn-sm" href="MoizVoiceStudio.zip" download>⬇ Download Extension</a></div>
+</div></header>
 <main>
   <section class="hero">
     <div class="wrap">
       <span class="pill"><span class="pulse"></span> Free to try — no sign-up needed</span>
       <h1>Turn any script into a <span class="grad">natural human voice</span></h1>
       <p class="sub">Write it, pick a voice, press play. Moiz Voice Studio narrates your videos, stories and lessons in 100+ languages — and with the $15/month plan, it can speak in <strong>your own cloned voice</strong>.</p>
-      <div class="hero-stats">
+      <div class="hero-actions">
+<a class="btn btn-primary" href="generate.html">🎙️ Generate Voice — Free</a>
+<a class="btn btn-ghost" href="clone.html">🧬 Voice Clone</a>
+<a class="btn btn-ghost" href="MoizVoiceStudio.zip" download>⬇ Download Extension</a>
+</div>
+<div class="hero-stats">
         <div class="stat"><div class="num">100+</div><div class="lbl">Languages</div></div>
         <div class="stat"><div class="num">2 free</div><div class="lbl">Voices, unlimited length</div></div>
         <div class="stat"><div class="num">Unlimited</div><div class="lbl">Downloads in $15 plan</div></div>
@@ -217,73 +280,7 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
     </div>
   </section>
 
-  <!-- AdSense slot 1 of 3: after hero.
-       After AdSense approval, paste your ad unit code inside .ad-box below and remove the placeholder text. -->
-  <div class="ad-slot"><div class="ad-box">Advertisement</div></div>
-
-  <section class="studio" id="studio">
-    <div class="wrap">
-      <div class="studio-card">
-        <div class="studio-head">
-          <div class="studio-title"><span class="mic">🎙️</span> Make a voice</div>
-          <div class="free-meter">
-            <span id="freeLabel">2 of 2 free voices left</span>
-            <span class="free-dots" id="freeDots"><span class="fd"></span><span class="fd"></span></span>
-          </div>
-        </div>
-        <div class="studio-body">
-          <label for="script">Your script</label>
-          <textarea id="script" placeholder="Type or paste your script here… For example: Welcome to my channel. Today we are going to hear a story you will never forget."></textarea>
-          <div class="script-meta">
-            <span class="sample-links">Try a sample:
-              <button type="button" data-sample="en">English</button> ·
-              <button type="button" data-sample="ur">Urdu</button> ·
-              <button type="button" data-sample="es">Spanish</button>
-            </span>
-            <span id="charWrap"><span id="charCount">0</span> characters (free voices can be any length)</span>
-          </div>
-
-          <div class="controls">
-            <div>
-              <label for="voice">Voice &amp; language</label>
-              <select id="voice"><option value="">Loading voices…</option></select>
-            </div>
-            <div>
-              <label for="speed">Speed</label>
-              <div class="slider-row"><input type="range" id="speed" min="0.5" max="1.8" step="0.05" value="1"><span class="slider-val" id="speedVal">1.00×</span></div>
-            </div>
-            <div>
-              <label for="pitch">Pitch</label>
-              <div class="slider-row"><input type="range" id="pitch" min="0.5" max="1.6" step="0.05" value="1"><span class="slider-val" id="pitchVal">1.00</span></div>
-            </div>
-          </div>
-
-          <div class="wave" id="wave" aria-hidden="true"></div>
-
-          <div class="studio-actions">
-            <button class="btn btn-primary btn-play" id="playBtn" type="button">▶&nbsp; Generate voice</button>
-            <button class="btn btn-ghost btn-stop" id="stopBtn" type="button" disabled>■ Stop</button>
-            <button class="btn btn-ghost" id="downloadBtn" type="button">⬇ Download voice (MP3)</button>
-          </div>
-          <div class="status-line" id="statusLine" role="status"></div>
-          <p class="studio-note">You get 2 free voices of unlimited length. Unlimited MP3 downloads and voice cloning are included in the $15/month plan.</p>
-          <div class="clone-box" style="margin-top:22px;border:1px solid var(--line,#2a2a38);border-radius:16px;padding:18px">
-            <h3 style="margin:0 0 6px">🧬 Voice Clone <span style="font-size:.75rem;background:linear-gradient(90deg,var(--acc),var(--acc-2));color:#fff;padding:3px 10px;border-radius:99px;vertical-align:middle">$15/month plan</span></h3>
-            <p style="color:var(--muted);margin:0 0 14px">Clone your own voice from a 10–30 second sample. Upload a sample or record one here to preview it — cloned-voice generation is included in the one $15/month plan.</p>
-            <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-              <label class="btn btn-ghost" for="cloneFile" style="cursor:pointer">⬆ Upload voice sample</label>
-              <input type="file" id="cloneFile" accept="audio/*" hidden>
-              <button class="btn btn-ghost" id="cloneRecordBtn" type="button">● Record sample</button>
-              <button class="btn btn-primary" id="cloneGenerateBtn" type="button">Generate with my cloned voice</button>
-            </div>
-            <audio id="clonePreview" controls style="display:none;width:100%;margin-top:14px"></audio>
-            <div class="status-line" id="cloneStatus" role="status"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
+<div class="ad-slot"><div class="ad-box">Advertisement</div></div>
   <!-- ================= FEATURES ================= -->
   <section class="block" id="features">
     <div class="wrap">
@@ -314,54 +311,6 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
     </div>
   </section>
 
-  <!-- AdSense slot 2 of 3: in-content, before pricing.
-       After AdSense approval, paste your ad unit code inside .ad-box below and remove the placeholder text. -->
-  <div class="ad-slot"><div class="ad-box">Advertisement</div></div>
-
-  <!-- ================= PRICING ================= -->
-  <section class="block" id="pricing">
-    <div class="wrap">
-      <div class="eyebrow">Pricing</div>
-      <h2 class="title">2 free voices. One simple plan.</h2>
-      <p class="lead">Get 2 free voices of unlimited length. One $15/month plan adds voice cloning, unlimited downloads and premium features — no other tiers.</p>
-
-      <div class="pricing-grid">
-        <div class="plan">
-          <div class="pname">Free</div>
-          <div class="pdesc">2 free voices, as long as you like.</div>
-          <div class="price">$0<small> forever</small></div>
-          <ul>
-            <li><strong>2 free voices, unlimited length</strong></li>
-            <li class="no">Unlimited downloads (in $15 plan)</li>
-            <li>Natural standard voices, 100+ languages</li>
-            <li>Speed &amp; pitch control</li>
-            <li class="no">Voice cloning</li>
-            <li class="no">Ads shown on the website</li>
-          </ul>
-          <a class="btn btn-ghost" href="#studio">Make a free voice</a>
-        </div>
-
-        <div class="plan popular">
-          <span class="badge">One plan</span>
-          <div class="pname">Pro</div>
-          <div class="pdesc">Voice cloning and all premium features.</div>
-          <div class="price">$15<small> / month</small></div>
-          <ul>
-            <li><strong>Unlimited downloads</strong></li>
-            <li>Clone your own voice from a short sample</li>
-            <li>Premium cloud voices in the extension</li>
-            <li>Unlimited downloads</li>
-            <li>MP3 / WAV download</li>
-            <li><strong>No ads</strong></li>
-          </ul>
-          <a class="btn btn-primary" href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">Get the $15 plan on WhatsApp</a>
-        </div>
-
-        </div>
-      <p class="pricing-note" id="contact">To activate the $15/month plan, email us at <a href="mailto:moizahmad1258@gmail.com?subject=Moiz%20Voice%20Studio%20Pro%20Plan">moizahmad1258@gmail.com</a> or message us in our <a href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">WhatsApp group</a> and we will send your personal license key.</p>
-    </div>
-  </section>
-
   <!-- ================= EXTENSION ================= -->
   <section class="block" id="extension">
     <div class="wrap">
@@ -387,8 +336,8 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
     </div>
   </section>
 
-  <!-- ================= FAQ ================= -->
-  <section class="block" id="faq">
+
+<section class="block" id="faq">
     <div class="wrap">
       <div class="eyebrow">FAQ</div>
       <h2 class="title">Questions, answered</h2>
@@ -415,20 +364,22 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="brand" href="#"><img src="logo.png" alt="Moiz Voice Studio logo">Moiz Voice Studio<span class="dot">.</span></a>
+        <a class="brand" href="index.html"><img src="logo.png" alt="Moiz Voice Studio logo">Moiz Voice Studio<span class="dot">.</span></a>
         <p>Natural AI voices and voice cloning for creators — in 100+ languages, right from your browser.</p>
       </div>
       <div class="foot-links">
         <div>
           <h4>Product</h4>
-          <a href="#studio">Voice Maker</a>
-          <a href="#features">Features</a>
-          <a href="#pricing">Pricing</a> <a href="blog/">Blog</a>
-          <a href="#extension">Chrome Extension</a>
+          <a href="generate.html">Generate Voice</a>
+          <a href="clone.html">Voice Clone</a>
+          <a href="index.html#features">Features</a>
+          <a href="packages.html">Packages</a>
+          <a href="blog/">Blog</a>
+          <a href="MoizVoiceStudio.zip" download>Download Extension</a>
         </div>
         <div>
           <h4>Support</h4>
-          <a href="#faq">FAQ</a>
+          <a href="packages.html#faq">FAQ</a>
           <a href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">WhatsApp Group</a>
           <a href="mailto:moizahmad1258@gmail.com?subject=Moiz%20Voice%20Studio%20Support">Contact us</a>
           <a href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">Get the $15 plan</a>
@@ -442,362 +393,8 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
   </div>
 </footer>
 
-<!-- ================= UPGRADE POPUP ================= -->
-<div class="modal-backdrop" id="upgradeModal" role="dialog" aria-modal="true" aria-labelledby="upgradeTitle">
-  <div class="modal">
-    <button class="m-close" id="modalClose" type="button" aria-label="Close">✕</button>
-    <div class="m-icon">🎙️</div>
-    <h3 id="upgradeTitle">Voice cloning & unlimited downloads — $15/month</h3>
-    <p>Get the one $15/month plan for voice cloning and unlimited downloads, with premium quality and no ads.</p>
-    <div class="modal-plans">
-      <div class="m-plan hot">
-        <div class="mp-name">Pro <span class="mp-tag">One plan</span></div>
-        <div class="mp-price">$15<small> / month</small></div>
-        <ul>
-          <li>Unlimited downloads</li>
-          <li>Clone your own voice</li>
-          <li>Premium cloud voices</li>
-          <li>No ads</li>
-        </ul>
-      </div>
-      </div>
-    <a class="btn btn-primary" href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener" id="modalUpgrade">Get the $15 plan on WhatsApp →</a>
-    <br>
-    <button class="m-later" id="modalLater" type="button">Maybe later</button>
-  </div>
-</div>
 
-<script>
-(function(){
-  "use strict";
-  var FREE_LIMIT = 2;          // 2 free voices, unlimited length
-  var MAX_CHARS  = 100000;     // free voices can be any length
-  var STORE_KEY  = "mvs_free_voices_used";
 
-  var scriptEl  = document.getElementById("script");
-  var voiceEl   = document.getElementById("voice");
-  var speedEl   = document.getElementById("speed");
-  var pitchEl   = document.getElementById("pitch");
-  var speedVal  = document.getElementById("speedVal");
-  var pitchVal  = document.getElementById("pitchVal");
-  var playBtn   = document.getElementById("playBtn");
-  var stopBtn   = document.getElementById("stopBtn");
-  var statusEl  = document.getElementById("statusLine");
-  var charCount = document.getElementById("charCount");
-  var charWrap  = document.getElementById("charWrap");
-  var freeLabel = document.getElementById("freeLabel");
-  var freeDots  = document.getElementById("freeDots");
-  var waveEl    = document.getElementById("wave");
-  var modal     = document.getElementById("upgradeModal");
 
-  /* ---------- free-usage counter ---------- */
-  function usedCount(){
-    try { return Math.max(0, parseInt(localStorage.getItem(STORE_KEY) || "0", 10) || 0); }
-    catch(e){ return 0; }
-  }
-  function setUsed(n){
-    try { localStorage.setItem(STORE_KEY, String(n)); } catch(e){}
-  }
-  function remaining(){ return Math.max(0, FREE_LIMIT - usedCount()); }
-
-  function renderFreeMeter(){
-    var left = remaining();
-    freeLabel.textContent = left + " of " + FREE_LIMIT + " free voices left (unlimited length)";
-    var dots = freeDots.children;
-    for (var i = 0; i < dots.length; i++){ dots[i].className = "fd" + (i < usedCount() ? " used" : ""); }
-    playBtn.innerHTML = left === 0 ? "🔒&nbsp; Get the $15 plan to keep creating" : "▶&nbsp; Generate voice";
-  }
-
-  /* ---------- upgrade popup ---------- */
-  function openModal(){ modal.classList.add("open"); }
-  function closeModal(){ modal.classList.remove("open"); }
-  document.getElementById("modalClose").addEventListener("click", closeModal);
-  document.getElementById("modalLater").addEventListener("click", closeModal);
-  document.getElementById("modalUpgrade").addEventListener("click", closeModal);
-  modal.addEventListener("click", function(e){ if (e.target === modal) closeModal(); });
-  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeModal(); });
-
-  /* ---------- waveform decoration ---------- */
-  var bars = [];
-  for (var b = 0; b < 56; b++){
-    var s = document.createElement("span");
-    s.style.height = (8 + Math.round(Math.abs(Math.sin(b * 0.55)) * 30)) + "px";
-    waveEl.appendChild(s); bars.push(s);
-  }
-  var waveTimer = null;
-  function waveStart(){
-    waveEl.classList.add("playing");
-    waveTimer = setInterval(function(){
-      bars.forEach(function(bar){
-        bar.style.height = (6 + Math.round(Math.random() * 36)) + "px";
-      });
-    }, 160);
-  }
-  function waveStop(){
-    waveEl.classList.remove("playing");
-    if (waveTimer){ clearInterval(waveTimer); waveTimer = null; }
-    bars.forEach(function(bar, i){
-      bar.style.height = (8 + Math.round(Math.abs(Math.sin(i * 0.55)) * 30)) + "px";
-    });
-  }
-
-  /* ---------- voices ---------- */
-  var voices = [];
-  var PREFERRED = ["ur", "hi", "en", "es", "ar"];
-  function langName(code){
-    try { return new Intl.DisplayNames(["en"], {type:"language"}).of(code) || code; }
-    catch(e){ return code; }
-  }
-  function loadVoices(){
-    voices = window.speechSynthesis ? speechSynthesis.getVoices() : [];
-    if (!voices.length) return;
-    var groups = {};
-    voices.forEach(function(v, i){
-      var base = (v.lang || "und").split("-")[0].toLowerCase();
-      (groups[base] = groups[base] || []).push(i);
-    });
-    var order = Object.keys(groups).sort(function(a, b){
-      var pa = PREFERRED.indexOf(a), pb = PREFERRED.indexOf(b);
-      if (pa !== -1 || pb !== -1) return (pa === -1 ? 99 : pa) - (pb === -1 ? 99 : pb);
-      return langName(a).localeCompare(langName(b));
-    });
-    voiceEl.innerHTML = "";
-    order.forEach(function(base){
-      var og = document.createElement("optgroup");
-      og.label = langName(base);
-      groups[base].forEach(function(i){
-        var v = voices[i];
-        var opt = document.createElement("option");
-        opt.value = String(i);
-        opt.textContent = v.name + " (" + v.lang + ")";
-        og.appendChild(opt);
-      });
-      voiceEl.appendChild(og);
-    });
-    // sensible default: first English voice, else first voice
-    var def = voices.findIndex(function(v){ return /^en/i.test(v.lang); });
-    voiceEl.value = String(def >= 0 ? def : 0);
-  }
-  if (window.speechSynthesis){
-    loadVoices();
-    speechSynthesis.onvoiceschanged = loadVoices;
-  } else {
-    voiceEl.innerHTML = "<option value=''>Voice not supported in this browser</option>";
-  }
-
-  /* ---------- character counter ---------- */
-  function renderCount(){
-    var n = scriptEl.value.length;
-    charCount.textContent = n.toLocaleString();
-    charWrap.classList.toggle("over", n > MAX_CHARS);
-  }
-  scriptEl.addEventListener("input", renderCount);
-
-  /* ---------- samples ---------- */
-  var SAMPLES = {
-    en: "Welcome to Moiz Voice Studio. Type any script, choose a voice, and hear it come to life in seconds. Perfect for videos, stories, and lessons.",
-    ur: "موئز وائس اسٹوڈیو میں خوش آمدید۔ اپنی کہانی لکھیں، آواز منتخب کریں، اور چند سیکنڈ میں اپنی ویڈیو کے لیے بہترین آواز حاصل کریں۔",
-    es: "Bienvenido a Moiz Voice Studio. Escribe tu guion, elige una voz y escúchala en segundos. Perfecto para videos, historias y lecciones."
-  };
-  document.querySelectorAll("[data-sample]").forEach(function(btn){
-    btn.addEventListener("click", function(){
-      scriptEl.value = SAMPLES[btn.getAttribute("data-sample")] || "";
-      renderCount(); scriptEl.focus();
-    });
-  });
-
-  /* ---------- sliders ---------- */
-  speedEl.addEventListener("input", function(){ speedVal.textContent = Number(speedEl.value).toFixed(2) + "×"; });
-  pitchEl.addEventListener("input", function(){ pitchVal.textContent = Number(pitchEl.value).toFixed(2); });
-
-  /* ---------- speech ---------- */
-  function setStatus(msg, isErr){
-    statusEl.textContent = msg || "";
-    statusEl.className = "status-line" + (isErr ? " err" : "");
-  }
-  function splitChunks(text){
-    var parts = text.match(/[^.!?\n]+[.!?]*\s*/g) || [text];
-    var chunks = [], cur = "";
-    parts.forEach(function(p){
-      if ((cur + p).length > 220 && cur){ chunks.push(cur); cur = p; }
-      else cur += p;
-    });
-    if (cur.trim()) chunks.push(cur);
-    return chunks;
-  }
-
-  var speaking = false;
-  function finishSpeaking(completed){
-    speaking = false;
-    waveStop();
-    stopBtn.disabled = true;
-    renderFreeMeter();
-    if (completed){
-      if (remaining() === 0){ setStatus("That was your last free voice. Get the $15/month plan for voice cloning and unlimited downloads."); openModal(); }
-      else setStatus("Done! You have " + remaining() + " free voice left, unlimited length.");
-    }
-  }
-
-  playBtn.addEventListener("click", function(){
-    if (speaking) return;
-    var text = scriptEl.value.trim();
-    if (!text){ setStatus("Please write a script first.", true); scriptEl.focus(); return; }
-    if (text.length > MAX_CHARS){
-      setStatus("Script is too long for one generation. Please split it into parts.", true);
-      return;
-    }
-    if (!window.speechSynthesis){
-      setStatus("Voice generation needs Chrome or Edge. Please open this page there.", true);
-      return;
-    }
-
-    var voice = voices[Number(voiceEl.value)] || null;
-    var chunks = splitChunks(text);
-    var idx = 0, counted = false;
-
-    speaking = true;
-    stopBtn.disabled = false;
-    playBtn.disabled = true;
-    setStatus("Generating your voice…");
-    waveStart();
-    speechSynthesis.cancel();
-
-    function speakNext(){
-      if (!speaking) return;
-      if (idx >= chunks.length){
-        playBtn.disabled = false;
-        finishSpeaking(true);
-        return;
-      }
-      var u = new SpeechSynthesisUtterance(chunks[idx++]);
-      if (voice){ u.voice = voice; u.lang = voice.lang; }
-      u.rate = Number(speedEl.value);
-      u.pitch = Number(pitchEl.value);
-      u.onstart = function(){
-        if (!counted){ counted = true; setUsed(usedCount() + 1); renderFreeMeter(); }
-        setStatus("Speaking… press Stop anytime.");
-      };
-      u.onend = speakNext;
-      u.onerror = function(e){
-        if (e.error === "interrupted" || e.error === "canceled") return;
-        playBtn.disabled = false;
-        setStatus("Something went wrong with that voice. Please try another voice.", true);
-        finishSpeaking(false);
-      };
-      speechSynthesis.speak(u);
-    }
-    speakNext();
-  });
-
-  stopBtn.addEventListener("click", function(){
-    if (!speaking) return;
-    speaking = false;
-    if (window.speechSynthesis) speechSynthesis.cancel();
-    playBtn.disabled = false;
-    setStatus("Stopped.");
-    finishSpeaking(false);
-    if (remaining() === 0) openModal();
-  });
-
-  /* ---------- MP3 download (standard voice for selected language) ---------- */
-  var downloadBtn = document.getElementById("downloadBtn");
-  function ttsChunks(text){
-    var parts = text.match(/[^.!?\n]+[.!?]*\s*/g) || [text], out = [], cur = "";
-    parts.forEach(function(part){
-      while (part.length > 180){ if (cur){ out.push(cur); cur=""; } out.push(part.slice(0,180)); part = part.slice(180); }
-      if ((cur + part).length > 180 && cur){ out.push(cur); cur = part; } else cur += part;
-    });
-    if (cur.trim()) out.push(cur);
-    return out;
-  }
-  function fetchMp3Part(text, lang){
-    return fetch("https://api.soundoftext.com/sounds", {method:"POST", headers:{"Content-Type":"application/json"},
-      body: JSON.stringify({engine:"Google", data:{text:text, voice:lang}})})
-      .then(function(r){ return r.json(); })
-      .then(function(j){
-        if (!j.success || !j.id) throw new Error("tts");
-        var tries = 0;
-        function poll(){
-          return fetch("https://api.soundoftext.com/sounds/" + j.id).then(function(r){ return r.json(); }).then(function(st){
-            if (st.status === "Done" && st.location) return st.location;
-            if (++tries > 30) throw new Error("tts-timeout");
-            return new Promise(function(res){ setTimeout(res, 1000); }).then(poll);
-          });
-        }
-        return poll();
-      });
-  }
-  downloadBtn.addEventListener("click", function(){
-    openModal();
-    setStatus("Unlimited MP3 downloads are included in the $15/month plan.");
-    return;
-    var text = scriptEl.value.trim();
-    if (!text){ setStatus("Please write a script first, then download.", true); scriptEl.focus(); return; }
-    var voice = voices[Number(voiceEl.value)] || null;
-    var lang = voice ? voice.lang : "en-US";
-    downloadBtn.disabled = true;
-    setStatus("Preparing your MP3 download…");
-    var chunks = ttsChunks(text), locations = [];
-    chunks.reduce(function(chain, chunk){
-      return chain.then(function(){ return fetchMp3Part(chunk, lang); }).then(function(loc){ locations.push(loc); });
-    }, Promise.resolve()).then(function(){
-      return Promise.all(locations.map(function(loc){ return fetch(loc).then(function(r){ if(!r.ok) throw new Error("dl"); return r.blob(); }); }));
-    }).then(function(blobs){
-      var blob = new Blob(blobs, {type:"audio/mpeg"});
-      var a = document.createElement("a");
-      a.href = URL.createObjectURL(blob); a.download = "moiz-voice.mp3";
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000);
-      setStatus("Downloaded moiz-voice.mp3.");
-    }).catch(function(){
-      if (locations.length){
-        window.open(locations[0], "_blank");
-        setStatus("Your MP3 opened in a new tab — use the player menu to save it.", true);
-      } else {
-        setStatus("Download could not be prepared right now. Please try again in a moment.", true);
-      }
-    }).then(function(){ downloadBtn.disabled = false; });
-  });
-
-  /* ---------- voice clone (paid $15 plan; sample preview works free) ---------- */
-  var cloneFile = document.getElementById("cloneFile");
-  var clonePreview = document.getElementById("clonePreview");
-  var cloneStatus = document.getElementById("cloneStatus");
-  var cloneRecordBtn = document.getElementById("cloneRecordBtn");
-  function cloneMsg(m){ cloneStatus.textContent = m || ""; }
-  cloneFile.addEventListener("change", function(){
-    var f = cloneFile.files && cloneFile.files[0];
-    if (!f) return;
-    clonePreview.src = URL.createObjectURL(f);
-    clonePreview.style.display = "block";
-    cloneMsg("Sample ready: " + f.name + ". Press play to preview, then generate with the $15/month plan.");
-  });
-  var recorder = null, recChunks = [];
-  cloneRecordBtn.addEventListener("click", function(){
-    if (recorder && recorder.state === "recording"){ recorder.stop(); return; }
-    if (!navigator.mediaDevices || !window.MediaRecorder){ cloneMsg("Recording is not supported in this browser — please upload a sample instead."); return; }
-    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
-      recChunks = []; recorder = new MediaRecorder(stream);
-      recorder.ondataavailable = function(e){ if (e.data.size) recChunks.push(e.data); };
-      recorder.onstop = function(){
-        stream.getTracks().forEach(function(t){ t.stop(); });
-        clonePreview.src = URL.createObjectURL(new Blob(recChunks, {type: recorder.mimeType || "audio/webm"}));
-        clonePreview.style.display = "block";
-        cloneRecordBtn.textContent = "● Record sample";
-        cloneMsg("Sample recorded. Press play to preview, then generate with the $15/month plan.");
-      };
-      recorder.start();
-      cloneRecordBtn.textContent = "■ Stop recording";
-      cloneMsg("Recording… speak naturally for 10–30 seconds, then press Stop.");
-    }).catch(function(){ cloneMsg("Microphone permission was not given — you can upload a sample instead."); });
-  });
-  document.getElementById("cloneGenerateBtn").addEventListener("click", function(){
-    openModal();
-  });
-
-  renderCount();
-  renderFreeMeter();
-})();
-</script>
 </body>
 </html>
