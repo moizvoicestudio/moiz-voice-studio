@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta name="google-site-verification" content="08LiV6ft5aq9_zerHQdTK6ju0ffBF4wbUuQCMjcStrU" />  
-  <meta name="google-adsense-account" content="ca-pub-2085961408476590">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2085961408476590" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-1798344892903976">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1798344892903976" crossorigin="anonymous"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Moiz Voice Studio — Turn Text Into Natural Voice, In Any Language</title>
-<meta name="description" content="Moiz Voice Studio turns any script into natural-sounding voice in 100+ languages. Try it free right here — clone your own voice and unlock unlimited generation with Pro.">
+<meta name="description" content="Moiz Voice Studio turns any script into natural-sounding voice in 100+ languages. Try it free right here — clone your own voice and clone your own voice with the $15/month plan.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -207,12 +207,12 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
     <div class="wrap">
       <span class="pill"><span class="pulse"></span> Free to try — no sign-up needed</span>
       <h1>Turn any script into a <span class="grad">natural human voice</span></h1>
-      <p class="sub">Write it, pick a voice, press play. Moiz Voice Studio narrates your videos, stories and lessons in 100+ languages — and with Pro, it can speak in <strong>your own cloned voice</strong>.</p>
+      <p class="sub">Write it, pick a voice, press play. Moiz Voice Studio narrates your videos, stories and lessons in 100+ languages — and with the $15/month plan, it can speak in <strong>your own cloned voice</strong>.</p>
       <div class="hero-stats">
         <div class="stat"><div class="num">100+</div><div class="lbl">Languages</div></div>
-        <div class="stat"><div class="num">2 free</div><div class="lbl">Voices to try</div></div>
-        <div class="stat"><div class="num">3 min</div><div class="lbl">Per free voice</div></div>
-        <div class="stat"><div class="num">$7</div><div class="lbl">Pro / month</div></div>
+        <div class="stat"><div class="num">2 free</div><div class="lbl">Voices, unlimited length</div></div>
+        <div class="stat"><div class="num">Unlimited</div><div class="lbl">Downloads in $15 plan</div></div>
+        <div class="stat"><div class="num">$15</div><div class="lbl">One plan / month</div></div>
       </div>
     </div>
   </section>
@@ -233,14 +233,14 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
         </div>
         <div class="studio-body">
           <label for="script">Your script</label>
-          <textarea id="script" maxlength="6000" placeholder="Type or paste your script here… For example: Welcome to my channel. Today we are going to hear a story you will never forget."></textarea>
+          <textarea id="script" placeholder="Type or paste your script here… For example: Welcome to my channel. Today we are going to hear a story you will never forget."></textarea>
           <div class="script-meta">
             <span class="sample-links">Try a sample:
               <button type="button" data-sample="en">English</button> ·
               <button type="button" data-sample="ur">Urdu</button> ·
               <button type="button" data-sample="es">Spanish</button>
             </span>
-            <span id="charWrap"><span id="charCount">0</span> / 3,000 characters (≈ 3 minutes of voice)</span>
+            <span id="charWrap"><span id="charCount">0</span> characters (free voices can be any length)</span>
           </div>
 
           <div class="controls">
@@ -263,9 +263,22 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
           <div class="studio-actions">
             <button class="btn btn-primary btn-play" id="playBtn" type="button">▶&nbsp; Generate voice</button>
             <button class="btn btn-ghost btn-stop" id="stopBtn" type="button" disabled>■ Stop</button>
+            <button class="btn btn-ghost" id="downloadBtn" type="button">⬇ Download voice (MP3)</button>
           </div>
           <div class="status-line" id="statusLine" role="status"></div>
-          <p class="studio-note">Free voices use natural standard voices. <a href="#extension">Voice cloning</a> and premium cloud voices are available in the Pro extension.</p>
+          <p class="studio-note">You get 2 free voices of unlimited length. Unlimited MP3 downloads and voice cloning are included in the $15/month plan.</p>
+          <div class="clone-box" style="margin-top:22px;border:1px solid var(--line,#2a2a38);border-radius:16px;padding:18px">
+            <h3 style="margin:0 0 6px">🧬 Voice Clone <span style="font-size:.75rem;background:linear-gradient(90deg,var(--acc),var(--acc-2));color:#fff;padding:3px 10px;border-radius:99px;vertical-align:middle">$15/month plan</span></h3>
+            <p style="color:var(--muted);margin:0 0 14px">Clone your own voice from a 10–30 second sample. Upload a sample or record one here to preview it — cloned-voice generation is included in the one $15/month plan.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+              <label class="btn btn-ghost" for="cloneFile" style="cursor:pointer">⬆ Upload voice sample</label>
+              <input type="file" id="cloneFile" accept="audio/*" hidden>
+              <button class="btn btn-ghost" id="cloneRecordBtn" type="button">● Record sample</button>
+              <button class="btn btn-primary" id="cloneGenerateBtn" type="button">Generate with my cloned voice</button>
+            </div>
+            <audio id="clonePreview" controls style="display:none;width:100%;margin-top:14px"></audio>
+            <div class="status-line" id="cloneStatus" role="status"></div>
+          </div>
         </div>
       </div>
     </div>
@@ -278,7 +291,7 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
       <h2 class="title">A full voice studio, right in your browser</h2>
       <p class="lead">Everything you need to voice a video, a story or a lesson — without recording yourself, and without hiring a voice artist.</p>
       <div class="grid grid-3">
-        <div class="card"><div class="icon">🧬</div><h3>Clone your own voice</h3><p>Give a 10–30 second sample and Moiz Voice Studio learns your voice, then narrates full scripts that sound like you. Available with Pro.</p></div>
+        <div class="card"><div class="icon">🧬</div><h3>Clone your own voice</h3><p>Give a 10–30 second sample and Moiz Voice Studio learns your voice, then narrates full scripts that sound like you. Included in the $15/month plan.</p></div>
         <div class="card"><div class="icon">🌍</div><h3>100+ languages</h3><p>Urdu, Hindi, English, Spanish, Arabic and more. One script can become a video for every audience you want to reach.</p></div>
         <div class="card"><div class="icon">⚡</div><h3>Ready in seconds</h3><p>No studio, no microphone, no waiting. Paste your script, choose a voice, and listen instantly.</p></div>
         <div class="card"><div class="icon">🎚️</div><h3>Speed &amp; pitch control</h3><p>Slow it down for a calm bedtime story or speed it up for an energetic short. Your voice, your pace.</p></div>
@@ -294,9 +307,9 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
       <div class="eyebrow">How it works</div>
       <h2 class="title">From script to voice in three steps</h2>
       <div class="grid grid-3">
-        <div class="card"><div class="step-num">1</div><h3>Write your script</h3><p>Type or paste up to 3,000 characters — about three minutes of narration — in the voice maker above.</p></div>
+        <div class="card"><div class="step-num">1</div><h3>Write your script</h3><p>Type or paste your script in the voice maker above. Your 2 free voices can be as long as you like.</p></div>
         <div class="card"><div class="step-num">2</div><h3>Pick a voice</h3><p>Choose the language and voice that fits your video, then fine-tune the speed and pitch.</p></div>
-        <div class="card"><div class="step-num">3</div><h3>Press play</h3><p>Listen instantly. Love it? Go Pro to clone your own voice and generate without the free limits.</p></div>
+        <div class="card"><div class="step-num">3</div><h3>Press play</h3><p>Listen instantly and download the MP3. Want it in your own voice? Clone it with the $15/month plan.</p></div>
       </div>
     </div>
   </section>
@@ -309,17 +322,17 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
   <section class="block" id="pricing">
     <div class="wrap">
       <div class="eyebrow">Pricing</div>
-      <h2 class="title">Start free. Upgrade when you grow.</h2>
-      <p class="lead">Try two full voices on us. When your channel needs more, Pro removes the limits — and the ads.</p>
+      <h2 class="title">2 free voices. One simple plan.</h2>
+      <p class="lead">Get 2 free voices of unlimited length. One $15/month plan adds voice cloning, unlimited downloads and premium features — no other tiers.</p>
 
       <div class="pricing-grid">
         <div class="plan">
           <div class="pname">Free</div>
-          <div class="pdesc">For trying things out and your first videos.</div>
+          <div class="pdesc">2 free voices, as long as you like.</div>
           <div class="price">$0<small> forever</small></div>
           <ul>
-            <li>2 free voices</li>
-            <li>Up to 3,000 characters per voice (≈ 3 minutes)</li>
+            <li><strong>2 free voices, unlimited length</strong></li>
+            <li class="no">Unlimited downloads (in $15 plan)</li>
             <li>Natural standard voices, 100+ languages</li>
             <li>Speed &amp; pitch control</li>
             <li class="no">Voice cloning</li>
@@ -329,37 +342,23 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
         </div>
 
         <div class="plan popular">
-          <span class="badge">Most popular</span>
+          <span class="badge">One plan</span>
           <div class="pname">Pro</div>
-          <div class="pdesc">For creators publishing every week.</div>
-          <div class="price">$7<small> / month</small></div>
-          <ul>
-            <li><strong>100,000 characters / month</strong> (≈ 100 minutes of voice)</li>
-            <li>Clone your own voice from a short sample</li>
-            <li>Premium cloud voices in the extension</li>
-            <li>Unlimited voices within your monthly budget</li>
-            <li>MP3 / WAV download</li>
-            <li><strong>No ads</strong></li>
-          </ul>
-          <a class="btn btn-primary" href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">Upgrade to Pro on WhatsApp</a>
-        </div>
-
-        <div class="plan">
-          <div class="pname">Ultra Pro</div>
-          <div class="pdesc">For channels and teams producing at scale.</div>
+          <div class="pdesc">Voice cloning and all premium features.</div>
           <div class="price">$15<small> / month</small></div>
           <ul>
-            <li><strong>500,000 characters / month</strong> (≈ 500 minutes of voice)</li>
-            <li>Everything in Pro</li>
-            <li>Priority generation</li>
-            <li>Long-form scripts for documentaries &amp; audiobooks</li>
+            <li><strong>Unlimited downloads</strong></li>
+            <li>Clone your own voice from a short sample</li>
+            <li>Premium cloud voices in the extension</li>
+            <li>Unlimited downloads</li>
             <li>MP3 / WAV download</li>
             <li><strong>No ads</strong></li>
           </ul>
-          <a class="btn btn-ghost" href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">Upgrade to Ultra Pro on WhatsApp</a>
+          <a class="btn btn-primary" href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">Get the $15 plan on WhatsApp</a>
         </div>
-      </div>
-      <p class="pricing-note" id="contact">To activate Pro or Ultra Pro, email us at <a href="mailto:moizahmad1258@gmail.com?subject=Moiz%20Voice%20Studio%20Pro%20Plan">moizahmad1258@gmail.com</a> or message us in our <a href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">WhatsApp group</a> and we will send your personal license key.</p>
+
+        </div>
+      <p class="pricing-note" id="contact">To activate the $15/month plan, email us at <a href="mailto:moizahmad1258@gmail.com?subject=Moiz%20Voice%20Studio%20Pro%20Plan">moizahmad1258@gmail.com</a> or message us in our <a href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">WhatsApp group</a> and we will send your personal license key.</p>
     </div>
   </section>
 
@@ -368,7 +367,7 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
     <div class="wrap">
       <div class="eyebrow">Chrome extension</div>
       <h2 class="title">Want your own cloned voice?</h2>
-      <p class="lead">Voice cloning and premium cloud voices live in the Moiz Voice Studio Chrome extension. Install it once, add your Pro license key, and narrate anything in your own voice.</p>
+      <p class="lead">Voice cloning and premium cloud voices live in the Moiz Voice Studio Chrome extension. Install it once, add your license key, and narrate anything in your own voice.</p>
 
       <div class="ext-card">
         <div>
@@ -394,12 +393,12 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
       <div class="eyebrow">FAQ</div>
       <h2 class="title">Questions, answered</h2>
       <div class="faq">
-        <details><summary>Is it really free to start?</summary><p>Yes. You get 2 free voices right here on the website, each up to 3,000 characters (about 3 minutes). No sign-up and no card required.</p></details>
-        <details><summary>What happens when my free voices finish?</summary><p>You can upgrade to Pro ($7/month) for 100,000 characters a month, voice cloning and no ads — or Ultra Pro ($15/month) for 500,000 characters a month.</p></details>
-        <details><summary>How does voice cloning work?</summary><p>With a Pro or Ultra Pro license, the Chrome extension lets you record or upload a 10–30 second sample of your voice. It builds a private voice model that can then narrate your scripts in your own voice.</p></details>
+        <details><summary>Is it really free?</summary><p>Yes. You get 2 free voices right here on the website, each of unlimited length. No sign-up and no card required.</p></details>
+        <details><summary>What does the $15/month plan include?</summary><p>There is only one paid plan: $15/month for voice cloning, unlimited downloads, premium cloud voices, all premium features and no ads.</p></details>
+        <details><summary>How does voice cloning work?</summary><p>With the $15/month plan, the Chrome extension lets you record or upload a 10–30 second sample of your voice. It builds a private voice model that can then narrate your scripts in your own voice.</p></details>
         <details><summary>Which languages are supported?</summary><p>Over 100 languages, including Urdu, Hindi, English, Spanish and Arabic. The exact voices available on this page depend on your browser; the extension adds premium cloud voices on top.</p></details>
         <details><summary>Can I use the voices in my YouTube videos?</summary><p>Yes — voices you generate for your own content are yours to publish. Just make sure any voice you clone is your own, or one you have clear permission to use.</p></details>
-        <details><summary>How do I get Pro?</summary><p>Message us in our <a href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">WhatsApp group</a> or email us at <a href="mailto:moizahmad1258@gmail.com?subject=Moiz%20Voice%20Studio%20Pro%20Plan">moizahmad1258@gmail.com</a> and we will send you a personal license key. Paste it into the extension and Pro features unlock instantly.</p></details>
+        <details><summary>How do I get the $15/month plan?</summary><p>Message us in our <a href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">WhatsApp group</a> or email us at <a href="mailto:moizahmad1258@gmail.com?subject=Moiz%20Voice%20Studio%20Pro%20Plan">moizahmad1258@gmail.com</a> and we will send you a personal license key. Paste it into the extension and Pro features unlock instantly.</p></details>
       </div>
 
       <div class="ethics">⚖️ <strong>Please use voices responsibly.</strong> Only clone your own voice, or a voice you have explicit permission to use. Never use Moiz Voice Studio to impersonate another person or to mislead anyone.</div>
@@ -432,7 +431,7 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
           <a href="#faq">FAQ</a>
           <a href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">WhatsApp Group</a>
           <a href="mailto:moizahmad1258@gmail.com?subject=Moiz%20Voice%20Studio%20Support">Contact us</a>
-          <a href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">Upgrade to Pro</a>
+          <a href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener">Get the $15 plan</a>
         </div>
       </div>
     </div>
@@ -448,31 +447,21 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
   <div class="modal">
     <button class="m-close" id="modalClose" type="button" aria-label="Close">✕</button>
     <div class="m-icon">🎙️</div>
-    <h3 id="upgradeTitle">You've used your 2 free voices</h3>
-    <p>Great start! Upgrade to keep creating — with your own cloned voice, premium quality, and no ads.</p>
+    <h3 id="upgradeTitle">Voice cloning & unlimited downloads — $15/month</h3>
+    <p>Get the one $15/month plan for voice cloning and unlimited downloads, with premium quality and no ads.</p>
     <div class="modal-plans">
       <div class="m-plan hot">
-        <div class="mp-name">Pro <span class="mp-tag">Popular</span></div>
-        <div class="mp-price">$7<small> / month</small></div>
+        <div class="mp-name">Pro <span class="mp-tag">One plan</span></div>
+        <div class="mp-price">$15<small> / month</small></div>
         <ul>
-          <li>100,000 characters / month</li>
+          <li>Unlimited downloads</li>
           <li>Clone your own voice</li>
           <li>Premium cloud voices</li>
           <li>No ads</li>
         </ul>
       </div>
-      <div class="m-plan">
-        <div class="mp-name">Ultra Pro</div>
-        <div class="mp-price">$15<small> / month</small></div>
-        <ul>
-          <li>500,000 characters / month</li>
-          <li>Everything in Pro</li>
-          <li>Priority generation</li>
-          <li>No ads</li>
-        </ul>
       </div>
-    </div>
-    <a class="btn btn-primary" href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener" id="modalUpgrade">Upgrade to Pro on WhatsApp →</a>
+    <a class="btn btn-primary" href="https://chat.whatsapp.com/DYNfXhI3alq6x3UfosmEz3" target="_blank" rel="noopener" id="modalUpgrade">Get the $15 plan on WhatsApp →</a>
     <br>
     <button class="m-later" id="modalLater" type="button">Maybe later</button>
   </div>
@@ -481,8 +470,8 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
 <script>
 (function(){
   "use strict";
-  var FREE_LIMIT = 2;          // free voices per visitor
-  var MAX_CHARS  = 3000;       // ~3 minutes per free voice
+  var FREE_LIMIT = 2;          // 2 free voices, unlimited length
+  var MAX_CHARS  = 100000;     // free voices can be any length
   var STORE_KEY  = "mvs_free_voices_used";
 
   var scriptEl  = document.getElementById("script");
@@ -513,16 +502,10 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
 
   function renderFreeMeter(){
     var left = remaining();
-    freeLabel.textContent = left + " of " + FREE_LIMIT + " free voice" + (left === 1 ? "" : "s") + " left";
+    freeLabel.textContent = left + " of " + FREE_LIMIT + " free voices left (unlimited length)";
     var dots = freeDots.children;
-    for (var i = 0; i < dots.length; i++){
-      dots[i].className = "fd" + (i < usedCount() ? " used" : "");
-    }
-    if (left === 0){
-      playBtn.innerHTML = "🔒&nbsp; Upgrade to keep creating";
-    } else {
-      playBtn.innerHTML = "▶&nbsp; Generate voice";
-    }
+    for (var i = 0; i < dots.length; i++){ dots[i].className = "fd" + (i < usedCount() ? " used" : ""); }
+    playBtn.innerHTML = left === 0 ? "🔒&nbsp; Get the $15 plan to keep creating" : "▶&nbsp; Generate voice";
   }
 
   /* ---------- upgrade popup ---------- */
@@ -650,24 +633,17 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
     stopBtn.disabled = true;
     renderFreeMeter();
     if (completed){
-      if (remaining() === 0){
-        setStatus("That was your last free voice. Upgrade to Pro to keep creating.");
-        openModal();               // auto-popup the moment free voices run out
-      } else {
-        setStatus("Done! You have " + remaining() + " free voice" + (remaining() === 1 ? "" : "s") + " left.");
-      }
+      if (remaining() === 0){ setStatus("That was your last free voice. Get the $15/month plan for voice cloning and unlimited downloads."); openModal(); }
+      else setStatus("Done! You have " + remaining() + " free voice left, unlimited length.");
     }
   }
 
   playBtn.addEventListener("click", function(){
     if (speaking) return;
-    // Free limit reached -> show the upgrade popup instead of generating.
-    if (remaining() <= 0){ openModal(); return; }
-
     var text = scriptEl.value.trim();
     if (!text){ setStatus("Please write a script first.", true); scriptEl.focus(); return; }
     if (text.length > MAX_CHARS){
-      setStatus("Free voices are up to 3,000 characters (≈ 3 minutes). Shorten the script, or upgrade to Pro for long scripts.", true);
+      setStatus("Script is too long for one generation. Please split it into parts.", true);
       return;
     }
     if (!window.speechSynthesis){
@@ -698,11 +674,7 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
       u.rate = Number(speedEl.value);
       u.pitch = Number(pitchEl.value);
       u.onstart = function(){
-        if (!counted){
-          counted = true;
-          setUsed(usedCount() + 1);   // one free voice consumed
-          renderFreeMeter();
-        }
+        if (!counted){ counted = true; setUsed(usedCount() + 1); renderFreeMeter(); }
         setStatus("Speaking… press Stop anytime.");
       };
       u.onend = speakNext;
@@ -725,6 +697,102 @@ footer{margin-top:90px;border-top:1px solid var(--line-soft);padding:44px 0 36px
     setStatus("Stopped.");
     finishSpeaking(false);
     if (remaining() === 0) openModal();
+  });
+
+  /* ---------- MP3 download (standard voice for selected language) ---------- */
+  var downloadBtn = document.getElementById("downloadBtn");
+  function ttsChunks(text){
+    var parts = text.match(/[^.!?\n]+[.!?]*\s*/g) || [text], out = [], cur = "";
+    parts.forEach(function(part){
+      while (part.length > 180){ if (cur){ out.push(cur); cur=""; } out.push(part.slice(0,180)); part = part.slice(180); }
+      if ((cur + part).length > 180 && cur){ out.push(cur); cur = part; } else cur += part;
+    });
+    if (cur.trim()) out.push(cur);
+    return out;
+  }
+  function fetchMp3Part(text, lang){
+    return fetch("https://api.soundoftext.com/sounds", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({engine:"Google", data:{text:text, voice:lang}})})
+      .then(function(r){ return r.json(); })
+      .then(function(j){
+        if (!j.success || !j.id) throw new Error("tts");
+        var tries = 0;
+        function poll(){
+          return fetch("https://api.soundoftext.com/sounds/" + j.id).then(function(r){ return r.json(); }).then(function(st){
+            if (st.status === "Done" && st.location) return st.location;
+            if (++tries > 30) throw new Error("tts-timeout");
+            return new Promise(function(res){ setTimeout(res, 1000); }).then(poll);
+          });
+        }
+        return poll();
+      });
+  }
+  downloadBtn.addEventListener("click", function(){
+    openModal();
+    setStatus("Unlimited MP3 downloads are included in the $15/month plan.");
+    return;
+    var text = scriptEl.value.trim();
+    if (!text){ setStatus("Please write a script first, then download.", true); scriptEl.focus(); return; }
+    var voice = voices[Number(voiceEl.value)] || null;
+    var lang = voice ? voice.lang : "en-US";
+    downloadBtn.disabled = true;
+    setStatus("Preparing your MP3 download…");
+    var chunks = ttsChunks(text), locations = [];
+    chunks.reduce(function(chain, chunk){
+      return chain.then(function(){ return fetchMp3Part(chunk, lang); }).then(function(loc){ locations.push(loc); });
+    }, Promise.resolve()).then(function(){
+      return Promise.all(locations.map(function(loc){ return fetch(loc).then(function(r){ if(!r.ok) throw new Error("dl"); return r.blob(); }); }));
+    }).then(function(blobs){
+      var blob = new Blob(blobs, {type:"audio/mpeg"});
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob); a.download = "moiz-voice.mp3";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000);
+      setStatus("Downloaded moiz-voice.mp3.");
+    }).catch(function(){
+      if (locations.length){
+        window.open(locations[0], "_blank");
+        setStatus("Your MP3 opened in a new tab — use the player menu to save it.", true);
+      } else {
+        setStatus("Download could not be prepared right now. Please try again in a moment.", true);
+      }
+    }).then(function(){ downloadBtn.disabled = false; });
+  });
+
+  /* ---------- voice clone (paid $15 plan; sample preview works free) ---------- */
+  var cloneFile = document.getElementById("cloneFile");
+  var clonePreview = document.getElementById("clonePreview");
+  var cloneStatus = document.getElementById("cloneStatus");
+  var cloneRecordBtn = document.getElementById("cloneRecordBtn");
+  function cloneMsg(m){ cloneStatus.textContent = m || ""; }
+  cloneFile.addEventListener("change", function(){
+    var f = cloneFile.files && cloneFile.files[0];
+    if (!f) return;
+    clonePreview.src = URL.createObjectURL(f);
+    clonePreview.style.display = "block";
+    cloneMsg("Sample ready: " + f.name + ". Press play to preview, then generate with the $15/month plan.");
+  });
+  var recorder = null, recChunks = [];
+  cloneRecordBtn.addEventListener("click", function(){
+    if (recorder && recorder.state === "recording"){ recorder.stop(); return; }
+    if (!navigator.mediaDevices || !window.MediaRecorder){ cloneMsg("Recording is not supported in this browser — please upload a sample instead."); return; }
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(stream){
+      recChunks = []; recorder = new MediaRecorder(stream);
+      recorder.ondataavailable = function(e){ if (e.data.size) recChunks.push(e.data); };
+      recorder.onstop = function(){
+        stream.getTracks().forEach(function(t){ t.stop(); });
+        clonePreview.src = URL.createObjectURL(new Blob(recChunks, {type: recorder.mimeType || "audio/webm"}));
+        clonePreview.style.display = "block";
+        cloneRecordBtn.textContent = "● Record sample";
+        cloneMsg("Sample recorded. Press play to preview, then generate with the $15/month plan.");
+      };
+      recorder.start();
+      cloneRecordBtn.textContent = "■ Stop recording";
+      cloneMsg("Recording… speak naturally for 10–30 seconds, then press Stop.");
+    }).catch(function(){ cloneMsg("Microphone permission was not given — you can upload a sample instead."); });
+  });
+  document.getElementById("cloneGenerateBtn").addEventListener("click", function(){
+    openModal();
   });
 
   renderCount();
