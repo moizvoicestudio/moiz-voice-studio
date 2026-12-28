@@ -251,15 +251,46 @@ footer{background:linear-gradient(180deg,transparent,rgba(139,92,246,.05))}
 ::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:#262638;border-radius:99px}::-webkit-scrollbar-track{background:#07070c}
 @media(max-width:900px){.hero{padding-top:56px}.hero-stats .stat{padding:0 16px}.plan.popular{transform:none}.nav-links{border-radius:16px}.wave-card{padding:18px}.app-tabs a{padding:9px 15px;font-size:.88rem}}
 @media(prefers-reduced-motion:reduce){.wc-bars span,.pill .pulse{animation:none}html{scroll-behavior:auto}}
+
+/* ===== Left sidebar layout ===== */
+body{padding-left:264px}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:264px;z-index:70;display:flex;flex-direction:column;padding:28px 18px 22px;background:linear-gradient(180deg,rgba(18,18,30,.96),rgba(9,9,15,.97));border-right:1px solid rgba(255,255,255,.09);backdrop-filter:blur(20px) saturate(1.4);-webkit-backdrop-filter:blur(20px) saturate(1.4);overflow-y:auto;box-shadow:24px 0 60px rgba(0,0,0,.35)}
+.sidebar .brand{font-size:1.18rem;line-height:1.2;padding:2px 8px 22px;border-bottom:1px solid rgba(255,255,255,.08)}
+.sidebar .brand img{width:44px;height:44px;border-radius:12px;flex-shrink:0}
+.side-label{color:var(--faint);font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin:24px 10px 10px}
+.side-nav{display:flex;flex-direction:column;gap:6px}
+.side-nav a{display:flex;align-items:center;gap:13px;padding:13px 14px;border-radius:14px;color:var(--muted);font-weight:650;font-size:1rem;line-height:1.2;border:1px solid transparent;transition:background .18s,color .18s,border-color .18s,transform .18s}
+.side-nav a .ic{width:24px;text-align:center;font-size:1.12rem;flex-shrink:0}
+.side-nav a:hover{color:var(--text);background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.08);transform:translateX(2px)}
+.side-nav a.active{color:#fff;background:linear-gradient(135deg,rgba(139,92,246,.95),rgba(79,70,229,.95));border-color:rgba(167,139,250,.65);box-shadow:0 12px 30px rgba(139,92,246,.38)}
+.side-download{width:100%;margin-top:22px;padding:15px 16px;border-radius:14px;font-size:.98rem}
+.side-note{margin-top:auto;padding:18px 10px 0;color:var(--faint);font-size:.86rem;line-height:1.55}
+.side-note strong{color:#c4b5fd}
+@media(max-width:900px){
+  body{padding-left:0}
+  .sidebar{position:sticky;top:0;bottom:auto;width:100%;height:auto;padding:12px 16px 10px;flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px;overflow:visible;border-right:none;border-bottom:1px solid rgba(255,255,255,.09)}
+  .sidebar .brand{flex:1;min-width:0;font-size:1.02rem;padding:0;border-bottom:none}
+  .sidebar .brand img{width:36px;height:36px;border-radius:10px}
+  .side-label,.side-note{display:none}
+  .side-download{order:2;width:auto;margin:0;padding:10px 14px;font-size:.86rem;white-space:nowrap}
+  .side-nav{order:3;width:100%;flex-direction:row;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .side-nav::-webkit-scrollbar{display:none}
+  .side-nav a{white-space:nowrap;padding:10px 14px;font-size:.93rem;border-radius:999px;background:rgba(255,255,255,.035);border-color:rgba(255,255,255,.07)}
+  .side-nav a:hover{transform:none}
+  .side-nav a .ic{width:auto;font-size:1rem}
+}
+@media(max-width:520px){.sidebar .brand span.brand-name{max-width:150px}.side-download{padding:9px 11px;font-size:.8rem}}
 </style>
 </head>
 <body>
 <div class="ambient"></div>
-<header><div class="wrap nav">
-<a class="brand" href="index.html"><img src="logo.png" alt="Moiz Voice Studio logo">Moiz Voice Studio<span class="dot">.</span></a>
-<nav class="nav-links"><a href="index.html">Home</a><a href="index.html#free-voice">Free Voice</a><a href="generate.html">Generate Voice</a><a href="clone.html">Voice Clone</a><a href="packages.html" class="active">Packages</a><a href="blog/">Blog</a></nav>
-<div class="nav-cta"><a class="btn btn-primary btn-sm" href="MoizVoiceStudio.zip" download>⬇ Download Extension</a></div>
-</div></header>
+<aside class="sidebar" aria-label="Main menu">
+<a class="brand" href="index.html"><img src="logo.png" alt="Moiz Voice Studio logo"><span class="brand-name">Moiz Voice Studio<span class="dot">.</span></span></a>
+<div class="side-label">Menu</div>
+<nav class="side-nav"><a href="index.html"><span class="ic" aria-hidden="true">🏠</span>Home</a><a href="index.html#free-voice"><span class="ic" aria-hidden="true">🎁</span>Free Voice</a><a href="generate.html"><span class="ic" aria-hidden="true">🎙️</span>Generate Voice</a><a href="clone.html"><span class="ic" aria-hidden="true">🧬</span>Voice Clone</a><a href="packages.html" class="active"><span class="ic" aria-hidden="true">💎</span>Packages</a><a href="blog/"><span class="ic" aria-hidden="true">📝</span>Blog</a></nav>
+<a class="btn btn-primary side-download" href="MoizVoiceStudio.zip" download>⬇ Download Extension</a>
+<p class="side-note"><strong>2 free voices</strong>, unlimited length. Voice clone + unlimited downloads in the $15/month plan.</p>
+</aside>
 <main>
 <section class="page-hero"><div class="wrap">
 <span class="pill"><span class="pulse"></span> Simple pricing — one plan</span>
